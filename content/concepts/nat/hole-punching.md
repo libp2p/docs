@@ -113,7 +113,8 @@ a hole punching phase.
    - `Other_Peers` attempt to dial each of `B`'s addresses and report the
      outcome back to `B`.
    - Based on the reports, `B` can gauge whether it is publicly dialable and
-     determine if hole punching is needed.
+     determine if hole punching is needed. With AutoNAT v2, `B` can determine
+     reachability for each address individually (e.g., IPv4 vs IPv6).
 
    <!-- to add routing reference when available -->
    <!-- to add autorelay reference when available -->
